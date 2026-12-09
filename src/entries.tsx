@@ -241,6 +241,16 @@ const entries: Entry[] = [
       />
     ),
   },
+  {
+    column: 'work',
+    component: (
+      <Work
+        title="Sail to Sail game"
+        href="https://store.steampowered.com/app/5418780/Sail_to_Sail/"
+        note="2026"
+      />
+    ),
+  },
 
   { column: 'work', component: <Label>Elsewhere</Label> },
   {
